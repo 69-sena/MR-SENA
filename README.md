@@ -1,134 +1,118 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:101820,100:001F2B&text=MR.%20SENA&fontColor=00E5FF&fontSize=55&fontAlignY=38&desc=INDEPENDENT%20RESEARCHER&descAlignY=58&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,50:071923,100:003344&text=MR.%20SENA&fontSize=65&fontColor=00E5FF&fontAlignY=40&desc=INDEPENDENT%20RESEARCHER&descSize=16&descAlignY=60" width="100%" />
 
-### `> SYSTEM.IDENTITY`
+### `REVERSE ENGINEERING // GAME SECURITY`
 
-```bash
-┌──────────────────────────────────────────────┐
-│              RESEARCHER PROFILE               │
-├──────────────────────────────────────────────┤
-│ NAME       : MR. SENA                         │
-│ STATUS     : INDEPENDENT RESEARCHER            │
-│ SPECIALTY  : REVERSE ENGINEERING               │
-│ FIELD      : GAME EXPLOITATION RESEARCH        │
-│ FOCUS      : GAME SECURITY ANALYSIS            │
-│ MINDSET    : EXPLORING THE UNKNOWN             │
-└──────────────────────────────────────────────┘
-```
+**Exploring the Unknown. Beyond the Code.**
 
-**"Beyond the Code. Beneath the Surface."**
+[![Profile](https://img.shields.io/badge/IDENTITY-MR.SENA-00E5FF?style=flat-square)](https://github.com/)
+![Focus](https://img.shields.io/badge/FOCUS-RESEARCH-111111?style=flat-square)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-111111?style=flat-square)
 
 </div>
 
 ---
 
-### `01 // ABOUT`
+## `01` — ABOUT ME
 
-```cpp
-#include <iostream>
-using namespace std;
-
-class Researcher {
-public:
-    string identity = "MR. SENA";
-    string role = "Independent Researcher";
-
-    string[] expertise = {
-        "Reverse Engineering",
-        "Game Exploitation Research",
-        "Game Security Analysis",
-        "Software Internals",
-        "Technical Investigation"
-    };
-
-    void mission() {
-        cout << "Exploring the Unknown.";
-    }
-};
-
-int main() {
-    Researcher sena;
-    sena.mission();
-    return 0;
-}
+```text
++------------------------------------------+
+|               MR. SENA                   |
++------------------------------------------+
+| ROLE    : Independent Researcher         |
+| FIELD   : Reverse Engineering             |
+| FOCUS   : Game Exploitation Research      |
+| DOMAIN  : Game Security Analysis          |
+| MINDSET : Exploring the Unknown           |
++------------------------------------------+
 ```
 
-### `02 // RESEARCH DOMAINS`
+An independent researcher interested in understanding software architecture, analyzing game environments, investigating system behavior, and exploring the technical foundations behind digital platforms.
 
-| FIELD | SPECIALIZATION |
-|:---|:---|
-| `RE-01` | Reverse Engineering |
-| `EX-02` | Game Exploitation Research |
-| `SEC-03` | Game Security Analysis |
-| `BIN-04` | Binary Analysis |
-| `DEV-05` | Research & Tool Development |
+My approach is built around curiosity, experimentation, and technical investigation.
 
-### `03 // TECHNICAL INTERESTS`
+## `02` — RESEARCH DOMAINS
+
+| CODE | RESEARCH FIELD |
+|:---:|---|
+| RE-01 | Reverse Engineering |
+| EX-02 | Game Exploitation Research |
+| GS-03 | Game Security Analysis |
+| BA-04 | Binary Analysis |
+| SD-05 | Software Development |
+| TI-06 | Technical Investigation |
+
+## `03` — TECHNICAL INTERESTS
 
 ```yaml
 research:
-  - reverse_engineering
-  - game_internals
-  - binary_analysis
-  - software_security
-  - exploit_behavior
+  - Reverse Engineering
+  - Game Internals
+  - Exploit Behavior Analysis
+  - Binary Investigation
+  - Software Security
 
 development:
-  - custom_tools
-  - technical_utilities
-  - research_projects
+  - Custom Tools
+  - Research Utilities
+  - Technical Projects
+  - Documentation
 
-philosophy:
-  - analyze
-  - investigate
-  - experiment
-  - document
-  - understand
+approach:
+  - Analyze
+  - Investigate
+  - Experiment
+  - Document
+  - Understand
 ```
 
-### `04 // TERMINAL`
+## `04` — RESEARCH PHILOSOPHY
 
-```bash
-$ whoami
-MR. SENA
+```python
+class Research:
+    def __init__(self):
+        self.mindset = "Curiosity"
+        self.method = "Analysis"
+        self.process = "Experimentation"
+        self.goal = "Understanding"
 
-$ mission
-Explore systems beyond their visible boundaries.
+    def mission(self):
+        return "Exploring the Unknown."
 
-$ objective
-Understand what others overlook.
-
-$ status
-RESEARCH IN PROGRESS...
-
-$ motto
-Exploring the Unknown.
+research = Research()
+print(research.mission())
 ```
 
-### `05 // CONNECT`
+## `05` — ARCHIVE
 
-<div align="center">
+```text
+[ RESEARCH ARCHIVE ]
 
-[![GitHub](https://img.shields.io/badge/GitHub-MR.SENA-111111?style=for-the-badge&logo=github)](https://github.com/)
+01. Reverse Engineering Studies
+02. Game Security Investigations
+03. Exploitation Research
+04. Software Analysis
+05. Development Projects
 
-</div>
+STATUS: CONTINUOUSLY EXPANDING
+```
+
+## `06` — DISCLAIMER
+
+All research activities are intended for educational purposes, authorized security research, and technical analysis. Any testing or investigation should respect applicable laws, software licenses, and platform policies.
 
 ---
 
 <div align="center">
 
-```text
-[ MR. SENA // INDEPENDENT RESEARCHER ]
+### `MR. SENA`
 
-THINK DEEPER.
-ANALYZE FURTHER.
-GO BEYOND.
+**INDEPENDENT RESEARCHER**
 
-© 2026 MR. SENA
-```
+`THINK DEEPER · ANALYZE FURTHER · GO BEYOND`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:001F2B,50:101820,100:050505" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:003344,50:071923,100:000000" width="100%" />
 
 </div>
