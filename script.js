@@ -1,4 +1,4 @@
-var PROFILE={email:"404NotFound",github:"https://github.com/69-sena/MR-SENA",linkedin:"",telegram:"https://t.me/MR_SENA69"};
+var PROFILE={email:"404NotFound",github:"https://github.com/69-sena",linkedin:"",telegram:"https://t.me/MR_SENA69"};
 var WORKS=[
 {type:"Exploit Intelligence",title:"Roblox Exploitation Research",desc:"Research, analysis, and technical insights into Roblox exploits and other game environments.",tag:"ORIGIN"},
 {type:"Development",title:"Custom Game Tools",desc:"Collection of custom-built tools, utilities, and technical projects for various games.",tag:"DEV"},
